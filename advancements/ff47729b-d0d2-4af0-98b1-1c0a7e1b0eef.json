@@ -1,0 +1,51 @@
+{
+  "vanillatweaks:root": {
+    "criteria": {
+      "tick": "2025-07-28 09:20:49 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:player_head_drops": {
+    "criteria": {
+      "tick": "2025-07-28 09:20:49 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:multiplayer_sleep": {
+    "criteria": {
+      "tick": "2025-07-28 09:20:49 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-07-28 09:20:49 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:silence_mobs": {
+    "criteria": {
+      "tick": "2025-07-28 09:20:49 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:taiga": "2025-07-28 09:20:50 +0000"
+    },
+    "done": false
+  },
+  "vanillatweaks:painting_picker": {
+    "criteria": {
+      "tick": "2025-07-28 09:20:49 +0000"
+    },
+    "done": true
+  },
+  "vanillatweaks:more_mob_heads": {
+    "criteria": {
+      "tick": "2025-07-28 09:20:49 +0000"
+    },
+    "done": true
+  },
+  "DataVersion": 4438
+}
